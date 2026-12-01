@@ -10494,5 +10494,17 @@
         "day": 1740,
         "personnel": 1653465,
         "personnel*": "about"
+    },
+    {
+        "date": "2026-11-30",
+        "day": 1741,
+        "personnel": 1656343,
+        "personnel*": "about"
+    },
+    {
+        "date": "2026-12-01",
+        "day": 1742,
+        "personnel": 1658374,
+        "personnel*": "about"
     }
 ]

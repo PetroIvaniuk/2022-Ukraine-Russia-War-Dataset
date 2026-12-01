@@ -29426,5 +29426,41 @@
         "submarines": 2,
         "vehicles and fuel tanks": 181925,
         "special equipment": 4962
+    },
+    {
+        "date": "2026-11-30",
+        "day": 1741,
+        "aircraft": 456,
+        "helicopter": 356,
+        "tank": 12528,
+        "APC": 26056,
+        "field artillery": 52979,
+        "MRL": 2315,
+        "anti-aircraft warfare": 1786,
+        "ground robotic systems": 3268,
+        "drone": 626588,
+        "cruise missiles": 5278,
+        "naval ship": 36,
+        "submarines": 2,
+        "vehicles and fuel tanks": 182488,
+        "special equipment": 4971
+    },
+    {
+        "date": "2026-12-01",
+        "day": 1742,
+        "aircraft": 456,
+        "helicopter": 356,
+        "tank": 12529,
+        "APC": 26059,
+        "field artillery": 53039,
+        "MRL": 2318,
+        "anti-aircraft warfare": 1787,
+        "ground robotic systems": 3273,
+        "drone": 628151,
+        "cruise missiles": 5278,
+        "naval ship": 36,
+        "submarines": 2,
+        "vehicles and fuel tanks": 182978,
+        "special equipment": 4979
     }
 ]
