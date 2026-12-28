@@ -29930,5 +29930,23 @@
         "submarines": 2,
         "vehicles and fuel tanks": 193998,
         "special equipment": 5068
+    },
+    {
+        "date": "2026-12-28",
+        "day": 1769,
+        "aircraft": 457,
+        "helicopter": 356,
+        "tank": 12624,
+        "APC": 26573,
+        "field artillery": 53957,
+        "MRL": 2363,
+        "anti-aircraft warfare": 1826,
+        "ground robotic systems": 3434,
+        "drone": 656817,
+        "cruise missiles": 5397,
+        "naval ship": 36,
+        "submarines": 2,
+        "vehicles and fuel tanks": 194306,
+        "special equipment": 5071
     }
 ]
